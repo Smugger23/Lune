@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 148" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F6CE7B" stop-opacity="0.52"/>
+      <stop offset="48%" stop-color="#E4A255" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E4A255" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bookGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E8B86D" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E8B86D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="foxFur" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2935E"/>
+      <stop offset="55%" stop-color="#C96E42"/>
+      <stop offset="100%" stop-color="#A65332"/>
+    </linearGradient>
+    <linearGradient id="pageGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4E7CE"/>
+      <stop offset="100%" stop-color="#DECBA8"/>
+    </linearGradient>
+    <linearGradient id="pageGradR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFE0C4"/>
+      <stop offset="100%" stop-color="#D5BE97"/>
+    </linearGradient>
+    <linearGradient id="glassLantern" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2C6"/>
+      <stop offset="100%" stop-color="#F0B962"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle dark botanical sprigs & moons in background -->
+  <g opacity="0.55" stroke="#18121D" stroke-width="1.4">
+    <path d="M44 126c-6-18-8-38-2-58" />
+    <path d="M40 106c-10-4-16-2-20 4 8 4 15 2 20-4Z" fill="#3B2E42"/>
+    <path d="M41 90c9-6 15-5 20 0-6 6-13 6-20 0Z" fill="#3B2E42"/>
+    <path d="M43 75c-8-6-14-6-19-1 6 5 12 6 19 1Z" fill="#3B2E42"/>
+
+    <path d="M378 124c5-18 6-36 0-54" />
+    <path d="M380 103c10-4 16-2 20 4-7 4-15 2-20-4Z" fill="#3B2E42"/>
+    <path d="M379 88c-9-5-15-4-19 1 6 5 13 5 19-1Z" fill="#3B2E42"/>
+  </g>
+
+  <!-- Floating crescents & tiny stars -->
+  <path d="M96 34a8 8 0 1 0 10 10 6.5 6.5 0 0 1-10-10Z" fill="#E8B86D" opacity="0.45"/>
+  <path d="M332 24l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6 1.6-4.4Z" fill="#F5DF9D" opacity="0.88"/>
+  <path d="M138 20l1.2 3.2 3.2 1.2-3.2 1.2-1.2 3.2-1.2-3.2-3.2-1.2 3.2-1.2 1.2-3.2Z" fill="#F5EBDC" opacity="0.65"/>
+  <path d="M276 30l1 2.8 2.8 1-2.8 1-1 2.8-1-2.8-2.8-1 2.8-1 1-2.8Z" fill="#E8B86D" opacity="0.72"/>
+  <circle cx="72" cy="56" r="1.8" fill="#F5EBDC" opacity="0.42"/>
+  <circle cx="352" cy="56" r="1.7" fill="#E8B86D" opacity="0.52"/>
+  <circle cx="192" cy="18" r="1.4" fill="#F5DF9D" opacity="0.55"/>
+  <circle cx="244" cy="24" r="1.5" fill="#C9B7DB" opacity="0.48"/>
+
+  <!-- Warm ambient candlelight pools -->
+  <ellipse cx="304" cy="88" rx="68" ry="52" fill="url(#lanternGlow)"/>
+  <ellipse cx="188" cy="108" rx="115" ry="30" fill="url(#bookGlow)"/>
+
+  <!-- Ground shadow under tavern props -->
+  <ellipse cx="212" cy="126" rx="142" ry="12" fill="#160F1B" opacity="0.68"/>
+
+  <!-- Small green corked potion bottle (left side) -->
+  <g transform="translate(88 74)">
+    <rect x="9.5" y="1" width="9" height="6" rx="2" fill="#C48A5A" stroke="#1B131E" stroke-width="1.6"/>
+    <path d="M8 7h12v4H8Z" fill="#DDE4E6" stroke="#1B131E" stroke-width="1.5"/>
+    <path d="M9.5 11h9l2.4 4.2a12 12 0 1 1-13.8 0L9.5 11Z" fill="#CBE0DE" fill-opacity="0.28" stroke="#1B131E" stroke-width="1.7"/>
+    <path d="M3.2 26a11 11 0 0 0 21.6 0c-3.2-1.4-6.4 1.2-10.8.4-4.4-.8-7.6-1.8-10.8-.4Z" fill="#77BE8B" stroke="#1B131E" stroke-width="1.3"/>
+    <path d="M7.5 20.5c-1.4 1.8-2 4.2-1.7 6.4" stroke="#F5EBDC" stroke-width="1.7" opacity="0.82"/>
+    <circle cx="17.5" cy="30.5" r="1.4" fill="#D5F5DC"/>
+    <circle cx="12" cy="29" r="1" fill="#D5F5DC"/>
+  </g>
+
+  <!-- Open antique leather ledger book -->
+  <g transform="translate(122 66)">
+    <!-- Leather cover edges -->
+    <path d="M4 16L68 8l12 6 12-6 64 8 8 42-84 8-84-8 8-42Z" fill="#6F4433" stroke="#1B131E" stroke-width="1.9"/>
+    <!-- Cream left page -->
+    <path d="M12 12c22-4 46-4 68 5l0 41c-22-7-48-7-72-2L12 12Z" fill="url(#pageGradL)" stroke="#1B131E" stroke-width="1.6"/>
+    <!-- Cream right page -->
+    <path d="M148 12c-22-4-46-4-68 5l0 41c22-7 48-7 72-2l-4-44Z" fill="url(#pageGradR)" stroke="#1B131E" stroke-width="1.6"/>
+    <!-- Left page tiny ledger doodles: crescent moon & lines -->
+    <path d="M36 22a6.5 6.5 0 1 0 7.5 7.5 5 5 0 0 1-7.5-7.5Z" fill="#C99450" stroke="#7A5236" stroke-width="0.9"/>
+    <path d="M24 38h28M23 44h24M22 50h18" stroke="#9B7C61" stroke-width="1.2" opacity="0.72"/>
+    <!-- Right page tiny botanical sprig & ledger lines -->
+    <path d="M106 47c2-9 6-16 14-21" stroke="#6E8E68" stroke-width="1.3"/>
+    <path d="M112 36c-3-4-7-5-10-2 3 4 7 4 10 2ZM117 31c4-2 8-1 10 2-4 3-7 2-10-2Z" fill="#88C496" opacity="0.8"/>
+    <path d="M98 20h26M126 42h14M124 48h16" stroke="#9B7C61" stroke-width="1.2" opacity="0.72"/>
+    <!-- Bookmark ribbon -->
+    <path d="M80 57l-3 14 4.5-3 4.5 3-3-14" fill="#C96473" stroke="#1B131E" stroke-width="1.3"/>
+    <!-- Spine shadow -->
+    <path d="M80 17v41" stroke="#7A5640" stroke-width="1.5" opacity="0.65"/>
+  </g>
+
+  <!-- Sleeping cinnamon red fox curled cozily across the book -->
+  <g transform="translate(152 38)">
+    <!-- Soft curled body -->
+    <path d="M18 54C16 28 38 14 68 18c26 4 46 22 44 40-2 15-16 21-40 20-26-1-52-5-54-24Z" fill="url(#foxFur)" stroke="#1B131E" stroke-width="1.9"/>
+    <!-- Subtle warm back fur strokes -->
+    <path d="M46 26c8-2 16-1 23 2M76 31c6 3 11 7 14 12" stroke="#F0B17E" stroke-width="1.6" opacity="0.65"/>
+    <!-- Fluffy curled tail with cream tip wrapping around front -->
+    <path d="M96 42c16 8 24 22 14 33-9 9-32 10-52 3-10-3-16-9-13-15 3-6 14-5 24-2 16 4 28 1 30-7 1-4-1-8-3-12Z" fill="#BE6139" stroke="#1B131E" stroke-width="1.8"/>
+    <path d="M52 63c-7 2-12 6-10 11 3 6 14 9 24 8 4-5 4-11 0-16-4-3-9-4-14-3Z" fill="#F6E9D2" stroke="#1B131E" stroke-width="1.6"/>
+    <!-- Head tucked gently on left -->
+    <path d="M14 48c-2-13 6-22 19-21 12 1 21 11 19 24-1 10-11 15-21 13-11-2-16-7-17-16Z" fill="#D97C4B" stroke="#1B131E" stroke-width="1.8"/>
+    <!-- Left ear -->
+    <path d="M15 36L11 16l16 12" fill="#C96A3F" stroke="#1B131E" stroke-width="1.8"/>
+    <path d="M16 31l-2-10 9 7" fill="#462F38"/>
+    <!-- Right ear -->
+    <path d="M35 28l9-13 6 17" fill="#C96A3F" stroke="#1B131E" stroke-width="1.8"/>
+    <path d="M39 27l5-8 3 10" fill="#462F38"/>
+    <!-- Cream cheek tufts -->
+    <path d="M15 51c4 10 13 15 24 12 7-2 11-6 12-11-8-2-15 1-20 4-6-3-11-5-16-5Z" fill="#F5E7CE" stroke="#1B131E" stroke-width="1.3"/>
+    <!-- Peaceful closed eyes -->
+    <path d="M22 47c2.4 2.2 5.4 2.2 7.6 0" stroke="#2D1C22" stroke-width="1.6"/>
+    <path d="M35 48c2.2 2 5 2 7 0" stroke="#2D1C22" stroke-width="1.6"/>
+    <!-- Cute dark nose -->
+    <ellipse cx="32.5" cy="54.2" rx="2.6" ry="1.9" fill="#2A1C23"/>
+    <circle cx="31.7" cy="53.6" r="0.6" fill="#F5EBDC" opacity="0.8"/>
+    <!-- Tiny rosy blush -->
+    <ellipse cx="21" cy="52" rx="2.4" ry="1.2" fill="#E69B96" opacity="0.55"/>
+    <ellipse cx="43.5" cy="52.8" rx="2.4" ry="1.2" fill="#E69B96" opacity="0.5"/>
+    <!-- Cute tucked paw -->
+    <path d="M18 60c-3 3-2 7 2 8 5 1 9-1 9-4" fill="#3B2930" stroke="#1B131E" stroke-width="1.5"/>
+  </g>
+
+  <!-- Glowing antique brass tavern lantern (right side) -->
+  <g transform="translate(278 40)">
+    <!-- Handle ring -->
+    <path d="M18 14a8 8 0 0 1 16 0" stroke="#D9A457" stroke-width="2.2"/>
+    <circle cx="26" cy="5.5" r="3" stroke="#E8B86D" stroke-width="1.6"/>
+    <!-- Roof cap -->
+    <path d="M10 24h32l-5-8H15l-5 8Z" fill="#7D5438" stroke="#1B131E" stroke-width="1.8"/>
+    <path d="M7 24h38v4.2a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V24Z" fill="#9E6E46" stroke="#1B131E" stroke-width="1.6"/>
+    <!-- Glowing glass pane -->
+    <rect x="11.5" y="30.2" width="29" height="36" rx="4" fill="url(#glassLantern)" stroke="#1B131E" stroke-width="1.8"/>
+    <!-- Inner candle & warm flame -->
+    <rect x="22" y="54" width="8" height="10" rx="1.5" fill="#F7EAD0" stroke="#8C5932" stroke-width="1"/>
+    <path d="M26 39c4.5 5 5.6 10.2 0 13.6-5.6-3.4-4.5-8.6 0-13.6Z" fill="#FFF7DE"/>
+    <path d="M26 44c2 2.4 2.5 5 0 6.8-2.5-1.8-2-4.4 0-6.8Z" fill="#F2AE4B"/>
+    <!-- Metal bars -->
+    <path d="M19.5 30.2v36M32.5 30.2v36" stroke="#4D332B" stroke-width="1.5"/>
+    <!-- Base pedestal -->
+    <rect x="8.5" y="66.2" width="35" height="6" rx="2" fill="#9E6E46" stroke="#1B131E" stroke-width="1.7"/>
+    <rect x="6" y="72.2" width="40" height="6.5" rx="2.5" fill="#6E4A34" stroke="#1B131E" stroke-width="1.8"/>
+    <!-- Warm brass highlight -->
+    <path d="M12 69h28" stroke="#E8B86D" stroke-width="1.2" opacity="0.6"/>
+  </g>
+</svg>

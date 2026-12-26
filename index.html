@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#221B26">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Lune">
+  <meta name="description" content="Lune — a cozy fantasy tavern-inspired dark-mode daily spending ledger in IDR. Private, local-first, and fast for one-handed phone use.">
+  <title>Lune — Midnight Tavern Ledger</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <!-- Cozy dusky plum wallpaper with botanical sprigs, crescent moons & warm candlelight -->
+  <div class="ambient-sky" aria-hidden="true">
+    <div class="wallpaper-pattern"></div>
+    <div class="candle-glow candle-glow-top"></div>
+    <div class="candle-glow candle-glow-side"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <div class="app-shell">
+    <main id="app-view" class="app-view" aria-live="polite"></main>
+
+    <!-- Thumb-zone quick action + carved tavern bottom dock -->
+    <div class="bottom-chrome">
+      <button type="button" id="fab-add" class="fab-add" aria-label="Add spending">
+        <span class="fab-plus" aria-hidden="true"></span>
+        <span>Add Spending</span>
+      </button>
+
+      <nav class="bottom-dock" aria-label="Main navigation">
+        <button type="button" class="nav-btn is-active" data-tab="today" aria-current="page">
+          <span class="nav-icon" data-icon="today"></span>
+          <span class="nav-label">Today</span>
+        </button>
+        <button type="button" class="nav-btn" data-tab="insights">
+          <span class="nav-icon" data-icon="insights"></span>
+          <span class="nav-label">Insights</span>
+        </button>
+        <button type="button" class="nav-btn" data-tab="history">
+          <span class="nav-icon" data-icon="history"></span>
+          <span class="nav-label">History</span>
+        </button>
+        <button type="button" class="nav-btn" data-tab="settings">
+          <span class="nav-icon" data-icon="settings"></span>
+          <span class="nav-label">Settings</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Fast Add / Edit Expense Bottom Sheet -->
+  <dialog id="expense-dialog" class="sheet-dialog" aria-labelledby="expense-sheet-title"></dialog>
+
+  <!-- Management / Confirm Modal Sheet (Presets, Recurring, Categories, Restore, Clear) -->
+  <dialog id="manage-dialog" class="sheet-dialog" aria-labelledby="manage-sheet-title"></dialog>
+
+  <!-- Hidden file input for JSON backup restore -->
+  <input id="restore-file-input" type="file" accept=".json,application/json" hidden>
+
+  <!-- Undo / Feedback Toast -->
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
